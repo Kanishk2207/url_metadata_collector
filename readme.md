@@ -1,6 +1,6 @@
 # URL Metadata Inventory Service
 
-A production-grade async HTTP metadata collection service built with **FastAPI**, **MongoDB**, and **Docker Compose**. It fetches, stores, and serves headers, cookies, and page source for any given URL.
+A async HTTP metadata collection service built with **FastAPI**, **MongoDB**, and **Docker Compose**. It fetches, stores, and serves headers, cookies, and page source for any given URL.
 
 ---
 
